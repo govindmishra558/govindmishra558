@@ -1,6 +1,6 @@
 # Hi, I'm Govind Mishra 👋
 
-💻 Frontend & Full Stack Developer from India.
+💻 MERN & Full Stack Developer from India.
 
 I enjoy building responsive web and mobile applications.
 
