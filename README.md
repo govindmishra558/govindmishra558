@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Govind Mishra 👋
 
-<!--
-**govindmishra558/govindmishra558** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Frontend & Full Stack Developer from India.
 
-Here are some ideas to get you started:
+I enjoy building responsive web and mobile applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently Working With
+- React.js & React Native
+- JavaScript & Node.js
+- Express.js & REST APIs
+- PostgreSQL, MongoDB & MySQL
+
+### 🛠️ Tools
+Git | GitHub | Postman | AWS | Vercel
+
+### 📫 Connect With Me
+- [Portfolio](https://govind-resume-1txe.vercel.app/)
+- [LinkedIn](https://www.linkedin.com/in/govind-mishra-515958269/)
+- [Email](mailto:govindmishra7755@gmail.com)
+
